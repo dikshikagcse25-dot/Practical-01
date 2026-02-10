@@ -4,7 +4,7 @@
 </head>
 <body bgcolor="blue">
 <h1 align="center">dikshika gharad</h1>
-<h2 align="CS25020</h2>
-<p> b tag is used to <b>bold any word</b>. i tag is used to give any word<i> italic theme.</i>. u is used to <u>underline any word</u></p>
+<h2 align="center">CS25020</h2>
+<p> b tag is used to <b>bold any word</b>.<br> i tag is used to give any word<i> italic theme.</i>.<br> u is used to <u>underline any word</u></p>
 </body>
 </html>
